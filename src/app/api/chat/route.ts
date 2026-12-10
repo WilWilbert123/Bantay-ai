@@ -32,7 +32,7 @@ export async function POST(req: Request) {
     // Simulate a fast "AI generation" delay (1.0 second) for snappy response feeling hehe
     await new Promise(resolve => setTimeout(resolve, 1000));
 
-    // 1. Run Safety Engine Classification
+    // 1. Run Safety Engine Classification hehe
     const safety = classifySafetyQuery(query);
 
     let responseText = "";
