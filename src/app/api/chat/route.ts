@@ -29,7 +29,7 @@ export async function POST(req: Request) {
     const query = lastMessage.content;
     const qLower = query.toLowerCase();
     
-    // Simulate a fast "AI generation" delay (1.0 second) for snappy response feeling
+    // Simulate a fast "AI generation" delay (1.0 second) for snappy response feeling hehe
     await new Promise(resolve => setTimeout(resolve, 1000));
 
     // 1. Run Safety Engine Classification
