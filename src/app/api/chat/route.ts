@@ -6,7 +6,7 @@ import { searchOfflineFacilities } from '@/lib/disaster/facility-finder';
 import { DISASTER_KNOWLEDGE_CORPUS } from '@/lib/rag/disaster-corpus';
 import { checkLocalModelReadiness } from '@/lib/ai/model-config';
 
-// Helper to deduplicate alerts by title & description
+// Helper to deduplicate alerts by title & description hehe
 function getUniqueAlerts(alerts: any[]) {
   const seen = new Set<string>();
   return alerts.filter(alert => {
